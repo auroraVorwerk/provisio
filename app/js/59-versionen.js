@@ -7,6 +7,27 @@
  */
 const VERSIONEN = [
   {
+    v: "Beta 1.10.4",
+    datum: "2. Dezember 2026",
+    kurz: "Statistik-PDF lässt sich auf dem iPhone wieder sichern und teilen",
+    teile: [
+      [
+        "Behoben",
+        [
+          "„Als PDF laden“ in der Statistik zeigte auf dem iPhone nur „gespeichert“, aber kein Fenster zum Sichern oder Teilen. Als Home-Bildschirm-App lässt iOS das Druckfenster nicht zu.",
+          "Die App erstellt das PDF jetzt selbst – auch offline. Danach „Teilen / Sichern“ antippen: in „Dateien“ sichern, per Mail oder AirDrop schicken oder drucken.",
+        ],
+      ],
+      [
+        "Verbessert",
+        [
+          "Das PDF heißt jetzt z. B. „Statistik KW49 2026 Vorname Nachname.pdf“.",
+          "Bei vielen Terminen geht die Tabelle auf weiteren Seiten weiter, der Tabellenkopf steht auf jeder Seite.",
+        ],
+      ],
+    ],
+  },
+  {
     v: "Beta 1.10.3",
     datum: "5. November 2026",
     kurz: "Neues Donna-Zeichen, Donna im Menü lila, schönere Statistik-PDF, sauberes PDF-Übernehmen-Blatt",
